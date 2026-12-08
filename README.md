@@ -111,3 +111,7 @@ This public repository is part of the [IMPERIAL Core source portfolio maintained
 A safe optional third-party training backend has been prepared in [IMPERIAL-Plugins](https://github.com/oromaskevic23-cmd/IMPERIAL-Plugins): synthetic-only data validation, pinned upstream/Qwen revisions, LoRA/QLoRA draft files, SHA-256 receipts and private local file preparation. The [architecture and release gates](docs/VELION_LLAMAFACTORY_CONNECTOR_20261101.md) explicitly preserve the canonical VELION fabric, HANTER/federated orchestration, independent NCA exams, Guardian Core and the protected Owner Approval Gateway.
 
 **Status:** code and CI tests only; no new trained model weights, GPU run, model benchmark superiority or production deployment is claimed. This work does not replace the documented 30 October SmolLM2 CPU LoRA experiment.
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
