@@ -40,9 +40,9 @@ This image is a design concept for the desktop and mobile experience, not a scre
 
 ## Official IMPERIAL Core web identity
 
-**[Alexander Romaskevich — official founder site](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/)** · **[IMPERIAL Core — official ecosystem site](https://oromaskevic23-cmd.github.io/Capital-Core-Public/)**
+**[Alexander Romaskevich — official founder site](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/)** · **[IMPERIAL Core — official ecosystem site](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/)**
 
-Alexander Romaskevich · RomaskevicH — founder-declared Architect, Owner and CEO of IMPERIAL Core. Both owner-maintained GitHub Pages sites provide 10 language versions. Their visibility on the public web is established; Google Search Console verification and indexing are separate, not claimed by these links.
+Alexander Romaskevich · RomaskevicH — founder-declared Architect, Owner and CEO of IMPERIAL Core. The corporate site defaults to English and includes an Arabic edition. Their visibility on the public web is established; Google Search Console verification and indexing are separate, not claimed by these links.
 
 
 ## Founder and architectural authority
@@ -76,6 +76,16 @@ Preserve the Federated Multi-Orchestrator Architecture, multiple organizational 
 - [Public portfolio and status definitions](https://github.com/oromaskevic23-cmd/Capital-Core-Public/blob/main/docs/PORTFOLIO.md).
 - [Verified milestones](https://github.com/oromaskevic23-cmd/Capital-Core-Public/blob/main/docs/EVIDENCE.md) and [engineering roadmap](https://github.com/oromaskevic23-cmd/Capital-Core-Public/blob/main/ROADMAP.md).
 - [Historical public specification notes](https://github.com/oromaskevic23-cmd/VELION-LLM-Public/blob/ac164c3ebf3eeef43451c72f8c090cad0cf35158/README.md) — retained in Git history; earlier role wording is superseded and design narratives do not establish runtime operation.
+
+## Reproduce the public routing checks
+
+The [public VELION fabric checkpoint](https://github.com/oromaskevic23-cmd/VELION-LLM-Public/tree/971850eefbc86b54ae295dc6889d2699d54a0e82) passed 32 local route-planning contract checks on Python 3.12.16. No provider calls, hardware upgrades, model weights or credentials are needed:
+
+```sh
+PYTHONPATH=src python3 -m unittest discover -s tests -p test_velion_fabric_v2.py -v
+```
+
+These checks cover a non-executing routing reference, not the quality of a model, a production service or competitive superiority. [Benchmark methodology](docs/VELION_COMPETITIVE_BENCHMARK_PROTOCOL.md). The official organization is [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core); this is not a link to a public VELION app.
 
 ## Collaboration, security and attribution
 
@@ -114,4 +124,4 @@ A safe optional third-party training backend has been prepared in [IMPERIAL-Plug
 
 ## Official IMPERIAL Core links
 
-[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
